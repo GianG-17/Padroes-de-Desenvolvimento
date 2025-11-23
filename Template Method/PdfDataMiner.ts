@@ -1,3 +1,5 @@
+import { DataMiner } from "./DataMiner";
+
 export class PdfDataMiner extends DataMiner {
 
     protected openFile(path: string): string {

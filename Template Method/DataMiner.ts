@@ -1,4 +1,4 @@
-abstract class DataMiner {
+export abstract class DataMiner {
     public mine(path: string): void {
         const fileContent = this.openFile(path);
         const rawData = this.extractData(fileContent);
